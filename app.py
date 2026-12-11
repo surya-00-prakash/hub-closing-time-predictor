@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="Hub Closing Predictor", page_icon="📦")
+st.set_page_config(page_title="Hub Closing Predictor | Surya Prakash", page_icon="📦")
 st.title("📦 Ekart Hazaribagh: Hub Closing Predictor")
 st.caption("pandas + scikit-learn models trained on simulated data. Retrain on real records for real use.")
 
