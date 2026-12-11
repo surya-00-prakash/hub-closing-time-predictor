@@ -1,5 +1,7 @@
 # Hub Closing Predictor (Ekart Hazaribagh)
 
+**▶ [Try the live app](https://surya-closing-time-predictor.streamlit.app)**
+
 Python, pandas, scikit-learn, Streamlit. Data is **simulated**; replace `data/*.csv` with real records (same columns) and retrain.
 
 1. **Hub closing time** from parcels, new/experienced wishmasters, opening time, last going-out time, rain, festival. Also shows experienced wishmasters needed for a target time.
