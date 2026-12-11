@@ -1,0 +1,9 @@
+@echo off
+cd /d "%~dp0"
+echo Installing packages...
+python -m pip install -r requirements.txt
+echo Training models...
+python src\train_models.py
+echo Starting app (browser will open)...
+python -m streamlit run app.py
+pause
